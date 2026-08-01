@@ -1,0 +1,13 @@
+version = 0.1
+
+[default.deploy.parameters]
+stack_name = "aws-study-vault-dev"
+resolve_s3 = true
+s3_prefix = "aws-study-vault-dev"
+confirm_changeset = true
+capabilities = "CAPABILITY_IAM"
+parameter_overrides = "StageName=\"dev\" DatabaseInstanceClass=\"db.t3.micro\""
+image_repositories = []
+
+[default.global.parameters]
+region = "eu-north-1"

@@ -1,0 +1,11 @@
+node_modules/
+.aws-sam/
+dist/
+coverage/
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+.env
+.env.*
+!.env.example
+.DS_Store

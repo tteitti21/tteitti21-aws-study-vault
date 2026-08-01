@@ -1,0 +1,10 @@
+version = 0.1
+
+[default.deploy.parameters]
+stack_name = "aws-study-vault-dev"
+resolve_s3 = true
+s3_prefix = "aws-study-vault-dev"
+region = "eu-north-1"
+capabilities = "CAPABILITY_IAM"
+confirm_changeset = true
+parameter_overrides = "StageName=dev DatabaseInstanceClass=db.t3.micro"

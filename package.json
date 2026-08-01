@@ -1,0 +1,24 @@
+{
+  "name": "aws-study-vault",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A learning project using Amazon S3, RDS, Lambda, and Cognito passwordless authentication.",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace backend && npm run build --workspace frontend",
+    "test": "npm run test --workspace backend",
+    "check": "npm run check --workspace backend && npm run check --workspace frontend",
+    "sam:build": "sam build",
+    "sam:validate": "sam validate --lint",
+    "deploy": "sam build && sam deploy --guided",
+    "configure": "node scripts/write-frontend-config.mjs",
+    "dev": "npm run dev --workspace frontend"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
+

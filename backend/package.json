@@ -1,0 +1,26 @@
+{
+  "name": "@study-vault/backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "check": "tsc --noEmit",
+    "test": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.850.0",
+    "@aws-sdk/rds-signer": "^3.850.0",
+    "@aws-sdk/s3-request-presigner": "^3.850.0",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.152",
+    "@types/node": "^22.15.0",
+    "@types/pg": "^8.15.5",
+    "@vitest/coverage-v8": "^3.2.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.0"
+  }
+}
